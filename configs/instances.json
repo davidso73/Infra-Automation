@@ -1,0 +1,8 @@
+[
+    {
+        "name": "web-server-01",
+        "os_type": "ubuntu-22.04",
+        "cpu_cores": 2,
+        "ram_gb": 4
+    }
+]
